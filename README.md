@@ -4,16 +4,15 @@
 
 ## Descrição
 O FastTasks é um sistema simples de cadastro e organização de tarefas feito com Vue.js.
-Funciona localmente, sem banco de dados e sem backend.
+Funciona localmente, sem banco de dados, sem backend e sem instalar nada.
 
 ## Objetivo acadêmico
 Praticar componentes Vue, diretivas, eventos, `props` e `emits`, além de trabalhar com Git e GitHub (branches, commits, push, pull, Pull Requests e merge).
 
 ## Tecnologias utilizadas
-- Vue.js 3
+- Vue.js 3 (via CDN)
 - JavaScript
 - HTML5 e CSS3
-- Vite (para executar o projeto)
 - Git e GitHub
 
 ## Funcionalidades implementadas
@@ -23,35 +22,27 @@ Praticar componentes Vue, diretivas, eventos, `props` e `emits`, além de trabal
 - Excluir tarefa
 - Contadores de total, pendentes e concluídas
 - Mensagem quando a lista está vazia
-- Filtro por status: Todas, Pendentes e Concluídas
 
 ## Estrutura de pastas
 ```
 projeto-vue/
 ├── src/
 │   ├── components/
-│   │   ├── FormTarefa.vue
-│   │   └── ListaTarefas.vue
-│   ├── App.vue
-│   └── main.js
+│   │   ├── FormTarefa.js
+│   │   └── ListaTarefas.js
+│   ├── App.js
+│   ├── main.js
+│   └── style.css
 ├── public/
+│   └── favicon.svg
 ├── index.html
-├── vite.config.js
 ├── .gitignore
-├── package.json
 └── README.md
 ```
 
-## Instalar as dependências
-```bash
-npm install
-```
-
 ## Executar o projeto
-```bash
-npm run dev
-```
-Abra o endereço mostrado no terminal (http://localhost:5173).
+Não precisa instalar nada. Abra o arquivo `index.html` no navegador (duplo clique).
+É necessário ter internet, porque o Vue é carregado pela CDN.
 
 ## Integrantes
 - Integrante 1: Aghata Santos
