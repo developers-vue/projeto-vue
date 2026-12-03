@@ -4,10 +4,59 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FastTasks</title>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg" />
+  <link rel="stylesheet" href="src/style.css" />
 </head>
 <body>
-  <div id="app"></div>
-  <script type="module" src="/src/main.js"></script>
+
+  <div id="app">
+    <div class="container">
+
+      <header class="cabecalho">
+        <h1>Fast<span>Tasks</span></h1>
+        <p class="slogan">Organize suas tarefas. Simplifique seu dia.</p>
+        <p class="descricao">
+          Cadastre, acompanhe e conclua suas tarefas em um só lugar.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2>Nova tarefa</h2>
+        <form-tarefa @adicionar="adicionarTarefa"></form-tarefa>
+      </section>
+
+      <section class="indicadores">
+        <div class="indicador">
+          <strong>{{ total }}</strong>
+          <span>Total</span>
+        </div>
+        <div class="indicador pendentes">
+          <strong>{{ pendentes }}</strong>
+          <span>Pendentes</span>
+        </div>
+        <div class="indicador concluidas">
+          <strong>{{ concluidas }}</strong>
+          <span>Concluídas</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Minhas tarefas</h2>
+
+        <lista-tarefas
+          :tarefas="tarefas"
+          @alternar="alternarTarefa"
+          @excluir="excluirTarefa"
+        ></lista-tarefas>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="src/components/FormTarefa.js"></script>
+  <script src="src/components/ListaTarefas.js"></script>
+  <script src="src/App.js"></script>
+  <script src="src/main.js"></script>
 </body>
 </html>
